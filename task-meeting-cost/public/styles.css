@@ -1,0 +1,107 @@
+:root {
+  --max-width: 900px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  display: flex;
+  min-height: 100vh;
+  align-items: flex-start;
+  justify-content: center;
+  background: #f5f7fa;
+  padding: 24px;
+}
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(20, 30, 40, 0.08);
+}
+h1 {
+  margin-top: 0;
+}
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+input[type="number"],
+input[type="text"],
+input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+}
+.person {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.person input {
+  flex: 1;
+}
+.person .prate {
+  width: 120px;
+}
+.person .remove {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+.summary {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+.actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button[disabled] {
+  opacity: 0.6;
+}
+.status {
+  margin-top: 12px;
+  min-height: 24px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  color: #14532d;
+  background: #ecfdf5;
+  font-size: 0.95rem;
+}
+.hidden {
+  display: none;
+}
+#history {
+  margin-top: 16px;
+}
+.hist-item {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+.explain {
+  color: #555;
+  margin-top: 6px;
+}

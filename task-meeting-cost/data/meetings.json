@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1780036798045,
+    "agenda": "growth",
+    "minutes": 30,
+    "participants": [
+      {
+        "name": "Organizer",
+        "hourlyRate": 100
+      },
+      {
+        "name": "Engineer",
+        "hourlyRate": 60
+      },
+      {
+        "name": "doctor",
+        "hourlyRate": 20
+      }
+    ],
+    "totalCost": 90,
+    "recommendation": "Worth it",
+    "createdAt": "2026-05-29T06:39:58.046Z"
+  },
+  {
+    "id": 1780036758292,
+    "agenda": "",
+    "minutes": 30,
+    "participants": [
+      {
+        "name": "Organizer",
+        "hourlyRate": 100
+      },
+      {
+        "name": "Engineer",
+        "hourlyRate": 60
+      }
+    ],
+    "totalCost": 80,
+    "recommendation": "Worth it",
+    "createdAt": "2026-05-29T06:39:18.292Z"
+  }
+]

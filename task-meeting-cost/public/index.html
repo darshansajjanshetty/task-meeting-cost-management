@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Meeting Cost Calculator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Meeting Cost Calculator</h1>
+
+      <section id="calculator">
+        <label>Agenda (one line)</label>
+        <input id="agenda" placeholder="E.g. Decide Q3 budget" />
+
+        <div class="row">
+          <div>
+            <label>Duration (minutes)</label>
+            <input id="minutes" type="number" min="0" value="30" />
+          </div>
+          <div>
+            <button id="addPerson">+ Add participant</button>
+          </div>
+        </div>
+
+        <div id="participants"></div>
+
+        <div class="summary">
+          <div>Total cost: <span id="total">$0.00</span></div>
+          <div>Recommendation: <strong id="recommendation">-</strong></div>
+          <div id="explanation" class="explain"></div>
+        </div>
+
+        <div class="actions">
+          <button id="save">Save meeting</button>
+          <button id="showHistory">Show history</button>
+        </div>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section id="history" class="hidden">
+        <h2>Saved Meetings</h2>
+        <div id="historyList"></div>
+        <button id="closeHistory">Close</button>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
